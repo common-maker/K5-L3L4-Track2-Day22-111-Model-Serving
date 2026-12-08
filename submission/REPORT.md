@@ -1,6 +1,6 @@
 # LAB 22 · Báo cáo: engine + quant nào cho Trợ lý Vận hành trên máy của chúng tôi?
 
-Nhóm: Nguyen Van Hau (2A202603932) · Máy: ThinkPad T14 G4, 13th Gen Intel Core i7-1370P (20 logical CPUs), 15.7 GB RAM (CPU-only, không GPU rời) · Engine + phiên bản: llama.cpp b13070 (`llama-server`, `llama-bench`, `llama-perplexity`, `llama-quantize`)
+Nhóm: 111, Nguyen Van Hau (2A202603932) · Máy: ThinkPad T14 G4, 13th Gen Intel Core i7-1370P (20 logical CPUs), 15.7 GB RAM (CPU-only, không GPU rời) · Engine + phiên bản: llama.cpp b13070 (`llama-server`, `llama-bench`, `llama-perplexity`, `llama-quantize`)
 Model: Qwen3-0.6B (tier `smoke`; đề bài dùng Qwen3-8B nhưng máy chỉ còn ~3.1–4.5 GB RAM trống lúc đo và repo không có sẵn file base logits 8B) · Ngày đo: 08/12/2026
 
 ## Khuyến nghị
