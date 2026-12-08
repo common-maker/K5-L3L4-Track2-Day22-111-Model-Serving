@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 88,
+ "max_vi_drop_pts": 5,
+ "why": "Mean KLD <= 0.05 and same-top >= 88% keep token distribution close to BF16, while <= 5 percentage-point drop on 30 LogiX Vietnamese tasks ensures operational assistant accuracy is preserved."
 }
